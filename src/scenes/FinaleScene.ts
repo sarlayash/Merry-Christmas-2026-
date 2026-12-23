@@ -1,0 +1,1 @@
+import Phaser from 'phaser';import {gameState} from '../state';export class FinaleScene extends Phaser.Scene{constructor(){super('Finale')}create(){this.add.text(this.scale.width/2,this.scale.height/2,`🏆 ${gameState.name}\nChristmas DSA Hero\n⭐ ${gameState.stars} stars`,{fontFamily:'Georgia',fontSize:'48px',color:'#f4c95d',align:'center'}).setOrigin(.5)}}
